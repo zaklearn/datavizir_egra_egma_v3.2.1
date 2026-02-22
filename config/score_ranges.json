@@ -1,0 +1,116 @@
+{
+  "egra": {
+    "clpm": {
+      "min": 0,
+      "max": 200,
+      "benchmark": 40,
+      "label": "Correct Letters Per Minute",
+      "unit": "letters/min"
+    },
+    "phoneme": {
+      "min": 0,
+      "max": 10,
+      "benchmark": 8,
+      "label": "Phoneme Awareness",
+      "unit": "out of 10"
+    },
+    "sound_word": {
+      "min": 0,
+      "max": 50,
+      "benchmark": 40,
+      "label": "Correctly Read Words",
+      "unit": "words"
+    },
+    "cwpm": {
+      "min": 0,
+      "max": 200,
+      "benchmark": 45,
+      "label": "Correct Words Per Minute",
+      "unit": "words/min"
+    },
+    "listening": {
+      "min": 0,
+      "max": 5,
+      "benchmark": 4,
+      "label": "Listening Comprehension",
+      "unit": "out of 5"
+    },
+    "orf": {
+      "min": 0,
+      "max": 200,
+      "benchmark": 45,
+      "label": "Oral Reading Fluency",
+      "unit": "words/min"
+    },
+    "comprehension": {
+      "min": 0,
+      "max": 5,
+      "benchmark": 3,
+      "label": "Reading Comprehension",
+      "unit": "out of 5"
+    }
+  },
+  "egma": {
+    "number_id": {
+      "min": 0,
+      "max": 20,
+      "benchmark": 15,
+      "label": "Number Identification",
+      "unit": "out of 20"
+    },
+    "discrimin": {
+      "min": 0,
+      "max": 10,
+      "benchmark": 8,
+      "label": "Number Discrimination",
+      "unit": "out of 10"
+    },
+    "missing_number": {
+      "min": 0,
+      "max": 10,
+      "benchmark": 7,
+      "label": "Missing Number",
+      "unit": "out of 10"
+    },
+    "addition": {
+      "min": 0,
+      "max": 20,
+      "benchmark": 15,
+      "label": "Addition",
+      "unit": "out of 20"
+    },
+    "subtraction": {
+      "min": 0,
+      "max": 20,
+      "benchmark": 12,
+      "label": "Subtraction",
+      "unit": "out of 20"
+    },
+    "problems": {
+      "min": 0,
+      "max": 5,
+      "benchmark": 3,
+      "label": "Word Problems",
+      "unit": "out of 5"
+    }
+  },
+  "thresholds": {
+    "zero_score": {
+      "acceptable": 5,
+      "concerning": 15,
+      "critical": 25
+    },
+    "reliability": {
+      "excellent": 0.9,
+      "good": 0.8,
+      "acceptable": 0.7,
+      "questionable": 0.6,
+      "poor": 0.0
+    },
+    "gender_gap": {
+      "minimal": 5,
+      "moderate": 10,
+      "significant": 15
+    }
+  }
+}

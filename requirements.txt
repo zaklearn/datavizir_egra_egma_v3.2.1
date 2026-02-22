@@ -1,0 +1,18 @@
+# DataVizir EGRA/EGMA v2.0
+streamlit
+pandas
+numpy
+plotly
+scipy
+python-docx
+openpyxl
+statsmodels
+kaleido
+python-dotenv
+matplotlib
+seaborn
+
+# AI Providers
+google-generativeai
+anthropic
+openai
